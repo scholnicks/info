@@ -9,7 +9,10 @@
 * [Great Circle Mapper](http://www.gcmap.com/mapui)
 * [Kayak](https://www.kayak.com/)
 * [Momondo](https://www.momondo.com/)
+* [Points Path](https://pointspath.com/)
 * [Rome2Rio](https://www.rome2rio.com/)
+* [SeatMaps](https://seatmaps.com/)A
+* [SkyScanner](https://www.skyscanner.com/)
 * [Southwest](https://www.southwest.com/)
 * [Turbli - turbulence history](https://turbli.com/)
 * [World Airport Codes](https://www.world-airport-codes.com/)
