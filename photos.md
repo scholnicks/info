@@ -1,8 +1,8 @@
 # Photos
 
-## Trips
-
 ### 2026
+* [Living Dead Weekend 2026](https://photos.app.goo.gl/pcuwFSvyNCyai1767)
+* [StokerCon 2026](https://photos.app.goo.gl/Uc75WfYtJnjWbVf26)
 * [Las Vegas / San Diego Apri 2026](https://photos.app.goo.gl/2xAiFBmHNic8QnaZ8)
 
 ### 2025
@@ -105,8 +105,6 @@
 
 ### 2000
 * [Caribbean Cruise May 2000](https://photos.app.goo.gl/dzJFuXmAujFywDeF9)
-
-## Other Photos
 
 ### Phipps Conservatory
 
