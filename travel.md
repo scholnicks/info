@@ -3,6 +3,7 @@
 ## Flights
 
 * [AeroLOPA - Detail Seat Maps](https://www.aerolopa.com/)
+* [Airport Codes](https://airportcod.es/)
 * [Check Flight Status and History](https://airlegit.com/app/flightstatus)
 * [flightradar24.com](https://www.flightradar24.com/)
 * [Google Flights](https://www.google.com/travel/flights/)
