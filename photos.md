@@ -1,6 +1,7 @@
 # Photos
 
 ### 2026
+* [Chicago July 2026](https://photos.app.goo.gl/zLsYqXobVR32RtbbA)
 * [Living Dead Weekend 2026](https://photos.app.goo.gl/pcuwFSvyNCyai1767)
 * [StokerCon 2026](https://photos.app.goo.gl/Uc75WfYtJnjWbVf26)
 * [Las Vegas / San Diego Apri 2026](https://photos.app.goo.gl/2xAiFBmHNic8QnaZ8)
