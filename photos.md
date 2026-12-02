@@ -1,6 +1,7 @@
 # Photos
 
 ### 2026
+* [New Orleans November 2026](https://photos.app.goo.gl/WsqVkDXicY4AySeaA)
 * [Austin Novemvber 2026](https://photos.app.goo.gl/DjVVFvMhHAeNxFFc9)
 * [Chicago July 2026](https://photos.app.goo.gl/zLsYqXobVR32RtbbA)
 * [Living Dead Weekend 2026](https://photos.app.goo.gl/pcuwFSvyNCyai1767)
